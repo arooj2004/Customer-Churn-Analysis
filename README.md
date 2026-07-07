@@ -184,9 +184,3 @@ Target these customers with proactive retention campaigns before they leave.
 - Connect SQL Server directly to Power BI for real-time dashboards.
 - Publish the dashboard using Power BI Service.
 
-
-Aspiring Data Analyst
-
-LinkedIn: *(Add your LinkedIn URL)*
-
-GitHub: *(Add your GitHub URL)*
